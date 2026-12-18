@@ -64,7 +64,3 @@ Durante a pesquisa, devem ser observados os seguintes pontos:
 - A ausência de dados não permite concluir que determinado fenômeno não exista.
 - Respostas geradas por inteligência artificial precisam ser conferidas nas fontes originais.
 - A análise de dados de usuários exige atenção à privacidade e à proteção de dados pessoais.
-
-## 6. Conclusão
-
-[Escrever uma conclusão própria após realizar os testes, considerando o papel das bibliotecas na democratização do conhecimento e as possibilidades de uso da tecnologia e da análise de dados para melhorar seus serviços.]
