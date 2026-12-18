@@ -2,8 +2,6 @@
 
 Este documento reúne as perguntas utilizadas na investigação sobre bibliotecas, seu papel social, a realidade brasileira, a transformação tecnológica e a análise de dados.
 
-As respostas devem ser registradas a partir das consultas realizadas no Gemini Notebook, mantendo as referências às fontes utilizadas pela ferramenta.
-
 ## 1. Conceito e papel social
 
 ### Pergunta 1
