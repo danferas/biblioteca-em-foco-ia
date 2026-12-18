@@ -11,7 +11,7 @@ A seleção contempla documentos institucionais, artigos científicos, pesquisas
 Documento que apresenta a missão e os princípios da biblioteca pública, destacando seu papel na educação, cultura, inclusão, acesso à informação e desenvolvimento social.
 
 - [IFLA-UNESCO Public Library Manifesto 2022 — lançamento](https://ifla.org/?p=210348)
-- [Manifesto 2022 em português — repositório IFLA](https://repository.ifla.org/rest/api/core/bitstreams/4851ec2e-12af-4ada-8654-f97ee547dbe8/content)
+- [Manifesto 2022 em português — repositório IFLA]([https://repository.ifla.org/rest/api/core/bitstreams/4851ec2e-12af-4ada-8654-f97ee547dbe8/content](https://repository.ifla.org/rest/api/core/bitstreams/4851ec2e-12af-4ada-8652-a58f85c7d373/content))
 - [Manifesto 2022 at a Glance](https://repository.ifla.org/items/cec5f4a0-d7d5-4f06-ba6e-cd8924b5b048/full)
 
 **Aplicação na pesquisa:** compreender a missão das bibliotecas públicas e os princípios que orientam seus serviços.
